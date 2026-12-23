@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Start Scan | ScamShield</title>
+
+    <link rel="stylesheet" href="style.css?v=4">
+    <script src="script.js?v=4" defer></script>
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="nav-container">
+
+            <a href="index.html" class="brand">
+                <img src="logo.png" alt="ScamShield Logo">
+                <span>ScamShield</span>
+            </a>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="scanner.html" class="active">Start Scan</a>
+                <a href="about.html">About This Site</a>
+                <a href="how.html">How It Works</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main class="scanner-section">
+
+        <div class="scanner-content">
+
+            <p class="hero-tag">YOUR SAFETY STARTS HERE</p>
+
+            <h1>Check Before You <span>Trust.</span></h1>
+
+            <p class="scanner-description">
+                Paste a suspicious message or link below to check
+                for potential scam warning signs.
+            </p>
+
+            <div class="scanner-box">
+
+                <label for="userInput">Enter Message or URL</label>
+
+                <textarea
+                    id="userInput"
+                    placeholder="Paste your suspicious message or link here..."
+                ></textarea>
+
+                <button type="button" class="scan-btn">
+                    Start Scan →
+                </button>
+
+                <p class="scanner-note">
+                    Your digital safety matters. Always verify
+                    suspicious information.
+                </p>
+
+            </div>
+
+            <div class="result-box">
+                <h2>Analysis Results</h2>
+                <p>Your scan results will appear here.</p>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>ScamShield © 2026 | Don't Just Trust. Verify.</p>
+        <p>Stay Alert. Stay Protected.</p>
+    </footer>
+
+</body>
+</html>
+

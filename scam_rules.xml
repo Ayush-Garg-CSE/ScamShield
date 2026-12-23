@@ -1,0 +1,1148 @@
+<?xml version='1.0' encoding='utf-8'?>
+<scamRules>
+    <category id="credential_request" name="Credential Theft" weight="35">
+        <pattern>share your otp</pattern>
+        <pattern>send your otp</pattern>
+        <pattern>provide your otp</pattern>
+        <pattern>tell me your otp</pattern>
+        <pattern>send otp for verification</pattern>
+        <pattern>share your password</pattern>
+        <pattern>provide your password</pattern>
+        <pattern>send your password</pattern>
+        <pattern>share your pin</pattern>
+        <pattern>share your upi pin</pattern>
+        <pattern>enter your upi pin to receive money</pattern>
+        <pattern>share your cvv</pattern>
+        <pattern>provide your cvv</pattern>
+        <pattern>send your card details</pattern>
+        <pattern>share your debit card details</pattern>
+        <pattern>share your credit card details</pattern>
+        <pattern>provide your net banking details</pattern>
+        <pattern>send your banking credentials</pattern>
+        <pattern>enter your card number and cvv</pattern>
+        <pattern>confirm your atm pin</pattern>
+        <pattern>tell us the one time password</pattern>
+        <pattern>enter your banking password</pattern>
+        <pattern>never share your otp with anyone</pattern>
+        <pattern>send the otp you received</pattern>
+        <pattern>tell us the otp sent to your phone</pattern>
+        <pattern>enter the otp to verify your account</pattern>
+        <pattern>enter your password</pattern>
+        <pattern>confirm your password</pattern>
+        <pattern>verify your password</pattern>
+        <pattern>enter your otp</pattern>
+        <pattern>share the otp</pattern>
+        <pattern>tell us the otp</pattern>
+        <pattern>enter the one time password</pattern>
+        <pattern>share your login details</pattern>
+        <pattern>confirm your login credentials</pattern>
+        <pattern>verify your net banking details</pattern>
+        <pattern>enter your internet banking password</pattern>
+        <pattern>provide your debit card pin</pattern>
+        <pattern>share your atm pin</pattern>
+        <pattern>enter your card cvv</pattern>
+        <pattern>provide the cvv number</pattern>
+        <pattern>verify your account password</pattern>
+        <pattern>submit your banking credentials</pattern>
+        <pattern>login to avoid account suspension</pattern>
+        <pattern>update your password using this link</pattern>
+        <pattern>enter your otp to complete kyc</pattern>
+        <pattern>share otp for kyc verification</pattern>
+        <pattern>provide otp to unblock account</pattern>
+        <pattern>enter your banking otp</pattern>
+        <pattern>submit your one time password</pattern>
+        <pattern>send the otp received on your phone</pattern>
+        <pattern>confirm your upi pin</pattern>
+        <pattern>enter your debit card pin</pattern>
+        <pattern>provide your internet banking password</pattern>
+        <pattern>give me the otp</pattern>
+        <pattern>tell me the otp</pattern>
+        <pattern>read out the otp</pattern>
+        <pattern>forward the otp</pattern>
+        <pattern>send the verification code</pattern>
+        <pattern>share the verification code</pattern>
+        <pattern>provide the security code</pattern>
+        <pattern>enter the code we sent you</pattern>
+        <pattern>enter the code received by sms</pattern>
+        <pattern>confirm the otp with our agent</pattern>
+        <pattern>share your mpin</pattern>
+        <pattern>tell us your cvv</pattern>
+        <pattern>provide card expiry date</pattern>
+        <pattern>enter your card expiry date</pattern>
+        <pattern>share your internet banking user id</pattern>
+        <pattern>send your login id and password</pattern>
+        <pattern>verify by entering your upi pin</pattern>
+        <pattern>enter upi pin to accept payment</pattern>
+        <pattern>scan qr code to receive money</pattern>
+        <pattern>approve the collect request to receive money</pattern>
+        <pattern>share the otp sent to your mobile</pattern>
+        <pattern>enter your upi pin to claim</pattern>
+        <pattern>enter your atm pin</pattern>
+        <pattern>send screenshot of payment</pattern>
+        <pattern>share payment screenshot</pattern>
+    </category>
+    <category id="personal_data_request" name="Sensitive Information Request" weight="18">
+        <pattern>send your account details</pattern>
+        <pattern>share your account number</pattern>
+        <pattern>provide your personal details</pattern>
+        <pattern>send your aadhaar number</pattern>
+        <pattern>share your aadhaar details</pattern>
+        <pattern>share your pan details</pattern>
+        <pattern>upload your identity proof</pattern>
+        <pattern>submit your banking information</pattern>
+        <pattern>provide your login credentials</pattern>
+        <pattern>confirm your card details</pattern>
+        <pattern>enter your personal information</pattern>
+        <pattern>submit your aadhaar details</pattern>
+        <pattern>provide your pan number</pattern>
+        <pattern>upload your identity documents</pattern>
+        <pattern>enter your bank details</pattern>
+        <pattern>provide your aadhaar number</pattern>
+        <pattern>send your pan card details</pattern>
+        <pattern>upload your pan card</pattern>
+        <pattern>provide your date of birth</pattern>
+        <pattern>share your full address</pattern>
+        <pattern>send your identity proof</pattern>
+        <pattern>upload identity documents</pattern>
+        <pattern>provide your bank account number</pattern>
+        <pattern>share your account details</pattern>
+        <pattern>send your registered mobile number</pattern>
+        <pattern>confirm your personal details</pattern>
+        <pattern>verify your identity details</pattern>
+        <pattern>submit your kyc documents</pattern>
+        <pattern>provide your customer id</pattern>
+        <pattern>verify your details</pattern>
+        <pattern>confirm your details using this link</pattern>
+        <pattern>submit your personal details</pattern>
+        <pattern>enter your kyc details</pattern>
+        <pattern>update your identity details</pattern>
+        <pattern>verify your bank details</pattern>
+        <pattern>provide your registered mobile number</pattern>
+        <pattern>enter your aadhaar and pan details</pattern>
+        <pattern>submit your customer information</pattern>
+        <pattern>confirm your identity through this link</pattern>
+        <pattern>enter your aadhaar number</pattern>
+        <pattern>share your aadhaar number</pattern>
+        <pattern>upload your aadhaar card</pattern>
+        <pattern>submit your date of birth</pattern>
+        <pattern>confirm your full name and address</pattern>
+        <pattern>enter your bank account number</pattern>
+        <pattern>provide your debit card number</pattern>
+        <pattern>submit your identity proof through this link</pattern>
+        <pattern>verify your personal information using this link</pattern>
+        <pattern>update your registered mobile number through this link</pattern>
+        <pattern>provide your customer id and account number</pattern>
+    </category>
+    <category id="payment_demand" name="Suspicious Payment Demand" weight="25">
+        <pattern>pay processing fee</pattern>
+        <pattern>pay registration fee</pattern>
+        <pattern>pay verification fee</pattern>
+        <pattern>pay activation fee</pattern>
+        <pattern>pay security deposit</pattern>
+        <pattern>pay advance fee</pattern>
+        <pattern>transfer money immediately</pattern>
+        <pattern>send money to this account</pattern>
+        <pattern>deposit money to claim</pattern>
+        <pattern>make an advance payment</pattern>
+        <pattern>pay to release your funds</pattern>
+        <pattern>pay to unlock your account</pattern>
+        <pattern>pay to receive your reward</pattern>
+        <pattern>pay delivery charges</pattern>
+        <pattern>pay customs charges</pattern>
+        <pattern>pay a refundable fee</pattern>
+        <pattern>send payment to confirm</pattern>
+        <pattern>transfer the amount to proceed</pattern>
+        <pattern>transfer the required amount</pattern>
+        <pattern>transfer the security deposit</pattern>
+        <pattern>send the amount to avoid arrest</pattern>
+        <pattern>pay to avoid arrest</pattern>
+        <pattern>transfer money for police verification</pattern>
+        <pattern>money must be deposited for verification</pattern>
+        <pattern>pay a small amount to receive cashback</pattern>
+        <pattern>refund the credited amount</pattern>
+        <pattern>return the excess amount</pattern>
+        <pattern>send the money back to the sender</pattern>
+        <pattern>pay the pending amount</pattern>
+        <pattern>pay the outstanding amount</pattern>
+        <pattern>pay a small redelivery fee</pattern>
+        <pattern>pay a small delivery fee</pattern>
+        <pattern>pay money to activate your job</pattern>
+        <pattern>pay money to unlock your account</pattern>
+        <pattern>pay a fee to claim your prize</pattern>
+        <pattern>pay the overdue amount</pattern>
+        <pattern>pay outstanding charges</pattern>
+        <pattern>pay overdue charges</pattern>
+        <pattern>pay a small verification amount</pattern>
+        <pattern>transfer the processing amount</pattern>
+        <pattern>deposit the required amount</pattern>
+        <pattern>pay to activate your account</pattern>
+        <pattern>pay to release the payment</pattern>
+        <pattern>pay to receive the refund</pattern>
+        <pattern>pay a refundable security deposit</pattern>
+        <pattern>send the amount to claim the offer</pattern>
+        <pattern>make payment to avoid penalty</pattern>
+        <pattern>pay the service charge immediately</pattern>
+        <pattern>clear the pending dues</pattern>
+        <pattern>settle the outstanding balance</pattern>
+        <pattern>pay the loan processing charges</pattern>
+        <pattern>pay the loan overdue charges</pattern>
+        <pattern>pay a refundable processing fee</pattern>
+        <pattern>pay the registration charge to proceed</pattern>
+        <pattern>pay a security deposit to receive the offer</pattern>
+        <pattern>transfer the verification fee</pattern>
+        <pattern>pay the release fee</pattern>
+        <pattern>pay the clearance charge</pattern>
+        <pattern>pay customs duty through this link</pattern>
+        <pattern>pay a small fee to claim your prize</pattern>
+        <pattern>send money to activate your account</pattern>
+        <pattern>transfer funds to the provided account</pattern>
+        <pattern>pay before the deadline to avoid penalty</pattern>
+        <pattern>make payment to unlock your refund</pattern>
+        <pattern>pay an advance amount before joining</pattern>
+        <pattern>deposit money to withdraw your earnings</pattern>
+        <pattern>pay token amount</pattern>
+        <pattern>send advance to book</pattern>
+        <pattern>pay fine to avoid legal action</pattern>
+        <pattern>pay penalty to avoid court</pattern>
+        <pattern>deposit amount to activate account</pattern>
+    </category>
+    <category id="account_threat" name="Bank Account and KYC Threat" weight="25">
+        <pattern>account will be blocked</pattern>
+        <pattern>account will be suspended</pattern>
+        <pattern>account will be deactivated</pattern>
+        <pattern>account will be closed</pattern>
+        <pattern>bank account blocked</pattern>
+        <pattern>bank account will be blocked</pattern>
+        <pattern>bank account suspended</pattern>
+        <pattern>bank account will be suspended</pattern>
+        <pattern>hdfc bank account will be suspended</pattern>
+        <pattern>sbi bank account will be suspended</pattern>
+        <pattern>icici bank account will be suspended</pattern>
+        <pattern>axis bank account will be suspended</pattern>
+        <pattern>pnb bank account will be suspended</pattern>
+        <pattern>hdfc bank account will be blocked</pattern>
+        <pattern>sbi bank account will be blocked</pattern>
+        <pattern>icici bank account will be blocked</pattern>
+        <pattern>axis bank account will be blocked</pattern>
+        <pattern>account access will be blocked</pattern>
+        <pattern>account access will be restricted</pattern>
+        <pattern>your account has been frozen</pattern>
+        <pattern>your account is about to expire</pattern>
+        <pattern>kyc has expired</pattern>
+        <pattern>kyc verification has failed</pattern>
+        <pattern>kyc update is mandatory</pattern>
+        <pattern>complete your kyc immediately</pattern>
+        <pattern>update your kyc immediately</pattern>
+        <pattern>update your kyc to avoid suspension</pattern>
+        <pattern>verify your bank account immediately</pattern>
+        <pattern>your account will be terminated</pattern>
+        <pattern>card will be deactivated</pattern>
+        <pattern>debit card will be blocked</pattern>
+        <pattern>sim card will be blocked</pattern>
+        <pattern>bank account has been suspended</pattern>
+        <pattern>account has been suspended</pattern>
+        <pattern>account is suspended</pattern>
+        <pattern>failed kyc verification</pattern>
+        <pattern>kyc verification failed</pattern>
+        <pattern>account suspended due to failed kyc</pattern>
+        <pattern>restore your account</pattern>
+        <pattern>account will be blocked due to kyc</pattern>
+        <pattern>your bank account is at risk</pattern>
+        <pattern>verify kyc to continue banking services</pattern>
+        <pattern>bank services will be stopped</pattern>
+        <pattern>kyc update required today</pattern>
+        <pattern>complete kyc to avoid account closure</pattern>
+        <pattern>your bank account will be blocked today</pattern>
+        <pattern>your account will be blocked today</pattern>
+        <pattern>your bank account will be blocked</pattern>
+        <pattern>your account will be suspended</pattern>
+        <pattern>your account has been put on hold</pattern>
+        <pattern>bank account may be frozen</pattern>
+        <pattern>your account access will be disabled</pattern>
+        <pattern>complete kyc to keep your account active</pattern>
+        <pattern>update kyc to avoid account block</pattern>
+        <pattern>your account will be deactivated</pattern>
+        <pattern>banking services will be stopped</pattern>
+        <pattern>your debit card will be blocked</pattern>
+        <pattern>your account is under verification</pattern>
+        <pattern>account verification is pending</pattern>
+        <pattern>failure to update kyc will block your account</pattern>
+        <pattern>your account will be closed today</pattern>
+        <pattern>bank account will be blocked today</pattern>
+        <pattern>account will be blocked today</pattern>
+        <pattern>your account will be suspended today</pattern>
+        <pattern>account will be blocked unless kyc is completed</pattern>
+        <pattern>complete kyc or your account will be blocked</pattern>
+        <pattern>kyc is required to prevent account suspension</pattern>
+        <pattern>failure to complete kyc will suspend your account</pattern>
+        <pattern>your banking access will be disabled</pattern>
+        <pattern>your bank services will be suspended</pattern>
+        <pattern>account restriction due to pending kyc</pattern>
+        <pattern>account will be restricted today</pattern>
+        <pattern>verify kyc to avoid account suspension</pattern>
+        <pattern>kyc pending account will be blocked</pattern>
+        <pattern>your account is at risk of suspension</pattern>
+        <pattern>account suspension notice</pattern>
+        <pattern>bank account suspension warning</pattern>
+        <pattern>your account will be blocked unless verified</pattern>
+        <pattern>account will be frozen today</pattern>
+        <pattern>complete verification to keep account active</pattern>
+        <pattern>your account will be blocked unless you verify</pattern>
+        <pattern>your account will be frozen immediately</pattern>
+        <pattern>your banking services will be stopped</pattern>
+        <pattern>your account will be closed due to kyc failure</pattern>
+        <pattern>account will be blocked if kyc is not updated</pattern>
+        <pattern>failure to update kyc will lead to account blocking</pattern>
+        <pattern>your account is scheduled for suspension</pattern>
+        <pattern>your account has been placed on hold</pattern>
+        <pattern>your bank account may be deactivated</pattern>
+        <pattern>your account will be restricted unless you act</pattern>
+        <pattern>your card will be blocked unless verified</pattern>
+        <pattern>your wallet will be suspended</pattern>
+        <pattern>your login will be disabled today</pattern>
+        <pattern>suspended today due to incomplete</pattern>
+    </category>
+    <category id="utility_threat" name="Utility Disconnection Threat" weight="25">
+        <pattern>electricity connection will be disconnected</pattern>
+        <pattern>electricity power will be disconnected</pattern>
+        <pattern>electricity will be disconnected tonight</pattern>
+        <pattern>power supply will be disconnected</pattern>
+        <pattern>electricity will be cut off</pattern>
+        <pattern>power will be cut off</pattern>
+        <pattern>electricity connection will be cut</pattern>
+        <pattern>electricity meter will be disconnected</pattern>
+        <pattern>electricity meter will be removed</pattern>
+        <pattern>electricity service will be terminated</pattern>
+        <pattern>immediate power disconnection</pattern>
+        <pattern>connection will be terminated tonight</pattern>
+        <pattern>water supply will be disconnected</pattern>
+        <pattern>gas connection will be disconnected</pattern>
+        <pattern>power will be disconnected</pattern>
+        <pattern>electricity will be disconnected</pattern>
+        <pattern>power supply will be cut</pattern>
+        <pattern>interruption of your electricity supply</pattern>
+        <pattern>electricity supply will be interrupted</pattern>
+        <pattern>electricity connection may be disconnected</pattern>
+        <pattern>your electricity will be disconnected today</pattern>
+        <pattern>electricity will be cut today</pattern>
+        <pattern>your electricity will be disconnected</pattern>
+        <pattern>electricity connection will be cut off</pattern>
+        <pattern>your power connection is at risk</pattern>
+        <pattern>pay now to avoid disconnection</pattern>
+        <pattern>your water connection will be stopped</pattern>
+        <pattern>gas service will be suspended</pattern>
+        <pattern>final notice before power disconnection</pattern>
+        <pattern>your utility service will be terminated</pattern>
+    </category>
+    <category id="unpaid_bill" name="Unpaid Bill Pressure" weight="10">
+        <pattern>unpaid electricity bill</pattern>
+        <pattern>previous month bill was not updated</pattern>
+        <pattern>pending electricity bill</pattern>
+        <pattern>outstanding electricity bill</pattern>
+        <pattern>electricity bill payment pending</pattern>
+        <pattern>your bill has not been paid</pattern>
+        <pattern>bill payment has failed</pattern>
+        <pattern>overdue electricity payment</pattern>
+        <pattern>previous bill is unpaid</pattern>
+        <pattern>payment not updated in our system</pattern>
+        <pattern>bill not updated</pattern>
+        <pattern>bill has not been updated</pattern>
+        <pattern>pending utility payment</pattern>
+        <pattern>electricity bill is pending</pattern>
+        <pattern>unpaid bill</pattern>
+        <pattern>outstanding amount</pattern>
+        <pattern>pending bill amount</pattern>
+        <pattern>bill payment is pending</pattern>
+        <pattern>your electricity bill is unpaid</pattern>
+        <pattern>your bill payment is overdue</pattern>
+        <pattern>overdue charges</pattern>
+        <pattern>overdue amount</pattern>
+        <pattern>overdue payment</pattern>
+        <pattern>pending dues</pattern>
+        <pattern>outstanding dues</pattern>
+        <pattern>outstanding charges</pattern>
+        <pattern>bill amount is overdue</pattern>
+        <pattern>your payment is overdue</pattern>
+        <pattern>payment is past due</pattern>
+        <pattern>loan payment is overdue</pattern>
+        <pattern>loan repayment is pending</pattern>
+        <pattern>installment payment is overdue</pattern>
+        <pattern>emi payment is overdue</pattern>
+        <pattern>emi is overdue</pattern>
+        <pattern>missed loan payment</pattern>
+        <pattern>missed emi payment</pattern>
+        <pattern>unpaid loan installment</pattern>
+        <pattern>pending loan installment</pattern>
+        <pattern>loan charges are pending</pattern>
+        <pattern>overdue loan charges</pattern>
+        <pattern>payment due for your loan</pattern>
+        <pattern>your loan payment is due</pattern>
+        <pattern>amount due on your loan</pattern>
+        <pattern>outstanding loan amount</pattern>
+        <pattern>pending repayment amount</pattern>
+        <pattern>your bill is overdue</pattern>
+        <pattern>there are overdue charges</pattern>
+        <pattern>your electricity bill is overdue</pattern>
+        <pattern>pay your pending gas bill</pattern>
+        <pattern>your water bill payment is overdue</pattern>
+        <pattern>outstanding bill must be cleared today</pattern>
+        <pattern>bill payment failed update payment details</pattern>
+        <pattern>your utility bill is unpaid</pattern>
+        <pattern>pay the pending bill to avoid disconnection</pattern>
+    </category>
+    <category id="fake_reward" name="Fake Reward or Lottery" weight="22">
+        <pattern>you have won</pattern>
+        <pattern>you are the winner</pattern>
+        <pattern>selected as a winner</pattern>
+        <pattern>claim your prize</pattern>
+        <pattern>claim your reward</pattern>
+        <pattern>claim your cashback</pattern>
+        <pattern>you won a lottery</pattern>
+        <pattern>international lottery winner</pattern>
+        <pattern>congratulations you have won</pattern>
+        <pattern>exclusive cash reward</pattern>
+        <pattern>free gift voucher</pattern>
+        <pattern>receive your prize money</pattern>
+        <pattern>your lucky draw prize</pattern>
+        <pattern>you have been selected for a reward</pattern>
+        <pattern>claim your free gift</pattern>
+        <pattern>you have won a free smartphone</pattern>
+        <pattern>claim your free smartphone</pattern>
+        <pattern>pay processing charges to claim</pattern>
+        <pattern>you have won a shopping voucher</pattern>
+        <pattern>you have won a cash prize</pattern>
+        <pattern>claim your reward now</pattern>
+        <pattern>you have been chosen for a prize</pattern>
+        <pattern>you are eligible for a reward</pattern>
+        <pattern>claim your cash reward</pattern>
+        <pattern>claim your bonus amount</pattern>
+        <pattern>you won a lucky draw</pattern>
+        <pattern>your number has won</pattern>
+        <pattern>you have received a gift</pattern>
+        <pattern>free reward waiting for you</pattern>
+        <pattern>limited time reward claim</pattern>
+        <pattern>claim the reward by paying a fee</pattern>
+        <pattern>pay charges to release your prize</pattern>
+        <pattern>you have won a guaranteed prize</pattern>
+        <pattern>claim your lottery winnings</pattern>
+        <pattern>you have been selected for a cash reward</pattern>
+        <pattern>pay processing fee to receive prize</pattern>
+        <pattern>your prize money is waiting</pattern>
+        <pattern>claim your free iphone</pattern>
+        <pattern>you won a lucky draw you never entered</pattern>
+        <pattern>send bank details to receive your reward</pattern>
+        <pattern>pay tax to release your lottery amount</pattern>
+    </category>
+    <category id="delivery_scam" name="Suspicious Delivery and Customs Message" weight="22">
+        <pattern>parcel delivery failed</pattern>
+        <pattern>package delivery failed</pattern>
+        <pattern>your package is on hold</pattern>
+        <pattern>parcel is on hold</pattern>
+        <pattern>pay delivery fee</pattern>
+        <pattern>pay customs fee</pattern>
+        <pattern>pay customs charges</pattern>
+        <pattern>confirm your delivery address</pattern>
+        <pattern>update your delivery address</pattern>
+        <pattern>delivery address is incomplete</pattern>
+        <pattern>parcel will be returned</pattern>
+        <pattern>package will be returned to sender</pattern>
+        <pattern>reschedule your parcel delivery</pattern>
+        <pattern>pay redelivery charges</pattern>
+        <pattern>parcel has been detained by customs</pattern>
+        <pattern>detained by customs</pattern>
+        <pattern>illegal items found in the shipment</pattern>
+        <pattern>customs clearance payment</pattern>
+        <pattern>customs clearance fee</pattern>
+        <pattern>shipment is held by customs</pattern>
+        <pattern>parcel is currently on hold</pattern>
+        <pattern>incomplete delivery payment</pattern>
+        <pattern>delivery payment is pending</pattern>
+        <pattern>small redelivery fee</pattern>
+        <pattern>pay a redelivery fee</pattern>
+        <pattern>delivery failed due to incomplete address</pattern>
+        <pattern>parcel delivery is pending</pattern>
+        <pattern>your parcel is waiting for delivery</pattern>
+        <pattern>pay a fee to release your parcel</pattern>
+        <pattern>your delivery is pending</pattern>
+        <pattern>delivery could not be completed</pattern>
+        <pattern>your parcel could not be delivered</pattern>
+        <pattern>your shipment is on hold</pattern>
+        <pattern>update address to receive parcel</pattern>
+        <pattern>pay a small delivery charge</pattern>
+        <pattern>pay additional customs duty</pattern>
+        <pattern>your parcel will be returned</pattern>
+        <pattern>track your parcel through this link</pattern>
+        <pattern>confirm parcel delivery details</pattern>
+        <pattern>delivery fee is pending</pattern>
+        <pattern>customs payment is required</pattern>
+        <pattern>your parcel is on hold pay customs fee</pattern>
+        <pattern>delivery failed update your address through this link</pattern>
+        <pattern>pay a redelivery charge</pattern>
+        <pattern>your package is held at customs</pattern>
+        <pattern>pay import duty to release your parcel</pattern>
+        <pattern>confirm your delivery address immediately</pattern>
+        <pattern>your shipment will be returned unless fee is paid</pattern>
+        <pattern>track your parcel using this link</pattern>
+        <pattern>pay a small fee to reschedule delivery</pattern>
+        <pattern>incomplete address</pattern>
+        <pattern>update your delivery details</pattern>
+        <pattern>to avoid return</pattern>
+    </category>
+    <category id="job_scam" name="Job and Task Scam" weight="30">
+        <pattern>pay registration fee for job</pattern>
+        <pattern>pay to get selected</pattern>
+        <pattern>pay to secure this job</pattern>
+        <pattern>guaranteed job placement</pattern>
+        <pattern>earn money by liking videos</pattern>
+        <pattern>earn money by watching videos</pattern>
+        <pattern>work from home registration fee</pattern>
+        <pattern>daily income guaranteed</pattern>
+        <pattern>earn thousands daily</pattern>
+        <pattern>no experience high salary</pattern>
+        <pattern>captcha typing job registration fee</pattern>
+        <pattern>pay training fee to get hired</pattern>
+        <pattern>deposit money to unlock tasks</pattern>
+        <pattern>complete prepaid tasks</pattern>
+        <pattern>recharge your task account</pattern>
+        <pattern>earn commission by completing tasks</pattern>
+        <pattern>pay application fee to confirm selection</pattern>
+        <pattern>selected for an online part time job</pattern>
+        <pattern>earn up to</pattern>
+        <pattern>completing simple tasks from home</pattern>
+        <pattern>online part time job</pattern>
+        <pattern>earn money from home</pattern>
+        <pattern>earn daily by completing tasks</pattern>
+        <pattern>work from home and earn</pattern>
+        <pattern>pay money to activate your job</pattern>
+        <pattern>pay a fee before joining</pattern>
+        <pattern>deposit money to start working</pattern>
+        <pattern>earn daily income from home</pattern>
+        <pattern>work from home and earn daily</pattern>
+        <pattern>pay a joining fee</pattern>
+        <pattern>pay an interview fee</pattern>
+        <pattern>pay a job confirmation fee</pattern>
+        <pattern>deposit money to start work</pattern>
+        <pattern>recharge wallet to complete tasks</pattern>
+        <pattern>complete tasks to withdraw earnings</pattern>
+        <pattern>guaranteed part time income</pattern>
+        <pattern>earn commission for simple tasks</pattern>
+        <pattern>job offer without interview</pattern>
+        <pattern>salary guaranteed without experience</pattern>
+        <pattern>pay to unlock your salary</pattern>
+        <pattern>withdrawal fee required for earnings</pattern>
+        <pattern>pay a fee to get this job</pattern>
+        <pattern>pay registration fee for interview</pattern>
+        <pattern>deposit money for job confirmation</pattern>
+        <pattern>pay for mandatory training before joining</pattern>
+        <pattern>pay for background verification</pattern>
+        <pattern>earn money by liking and rating products</pattern>
+        <pattern>complete prepaid tasks to earn commission</pattern>
+        <pattern>recharge your task wallet to withdraw earnings</pattern>
+        <pattern>pay to unlock the next task</pattern>
+        <pattern>guaranteed work from home income</pattern>
+        <pattern>job offer without interview with upfront fee</pattern>
+        <pattern>send security deposit for job placement</pattern>
+        <pattern>work from home part time</pattern>
+        <pattern>earn daily from mobile</pattern>
+        <pattern>hr recruiter here</pattern>
+        <pattern>rating hotels to earn</pattern>
+        <pattern>liking youtube videos to earn</pattern>
+        <pattern>liking youtube videos</pattern>
+        <pattern>rating hotels</pattern>
+        <pattern>found your resume on a job portal</pattern>
+        <pattern>daily working from home</pattern>
+    </category>
+    <category id="investment_scam" name="Investment Fraud" weight="25">
+        <pattern>guaranteed returns</pattern>
+        <pattern>guaranteed daily profit</pattern>
+        <pattern>double your money</pattern>
+        <pattern>triple your investment</pattern>
+        <pattern>risk free investment</pattern>
+        <pattern>assured high returns</pattern>
+        <pattern>earn profit instantly</pattern>
+        <pattern>invest and earn instantly</pattern>
+        <pattern>daily fixed income</pattern>
+        <pattern>high yield investment program</pattern>
+        <pattern>limited investment opportunity</pattern>
+        <pattern>guaranteed profit within days</pattern>
+        <pattern>recover your trading losses</pattern>
+        <pattern>double your investment in days</pattern>
+        <pattern>get guaranteed returns</pattern>
+        <pattern>double your money within days</pattern>
+        <pattern>guaranteed profit in seven days</pattern>
+        <pattern>earn fixed returns daily</pattern>
+        <pattern>get fixed daily returns</pattern>
+        <pattern>invest now for guaranteed profit</pattern>
+        <pattern>guaranteed daily returns</pattern>
+        <pattern>double your investment</pattern>
+        <pattern>risk free investment returns</pattern>
+        <pattern>assured monthly profit</pattern>
+        <pattern>send money to join investment plan</pattern>
+        <pattern>limited time investment opportunity</pattern>
+        <pattern>earn fixed profit every day</pattern>
+        <pattern>investment returns are guaranteed</pattern>
+        <pattern>deposit more to unlock profit</pattern>
+        <pattern>withdraw profit after paying tax</pattern>
+        <pattern>crypto investment guaranteed profit</pattern>
+        <pattern>exclusive investment group</pattern>
+        <pattern>invest today and double your money</pattern>
+        <pattern>double your money within seven days</pattern>
+        <pattern>double your investment in a week</pattern>
+        <pattern>guaranteed returns on investment</pattern>
+        <pattern>fixed daily returns</pattern>
+        <pattern>earn huge profits with little investment</pattern>
+        <pattern>high return with no effort</pattern>
+        <pattern>daily income from investment</pattern>
+        <pattern>investment plan with guaranteed profit</pattern>
+        <pattern>deposit funds to unlock higher returns</pattern>
+        <pattern>refer others to earn investment commission</pattern>
+        <pattern>withdraw profits after paying a fee</pattern>
+        <pattern>risk free investment opportunity</pattern>
+        <pattern>limited period investment scheme</pattern>
+        <pattern>crypto investment with guaranteed returns</pattern>
+        <pattern>forex profits guaranteed</pattern>
+        <pattern>multiply your investment quickly</pattern>
+    </category>
+    <category id="remote_access" name="Remote Access Risk" weight="30">
+        <pattern>download anydesk</pattern>
+        <pattern>install anydesk</pattern>
+        <pattern>download teamviewer</pattern>
+        <pattern>install teamviewer</pattern>
+        <pattern>install remote access app</pattern>
+        <pattern>give remote access</pattern>
+        <pattern>share your screen</pattern>
+        <pattern>allow screen sharing</pattern>
+        <pattern>install screen sharing app</pattern>
+        <pattern>download this apk file</pattern>
+        <pattern>install this apk to receive money</pattern>
+        <pattern>install this application for verification</pattern>
+        <pattern>enable accessibility permission</pattern>
+        <pattern>allow remote control of your phone</pattern>
+        <pattern>install this remote support app</pattern>
+        <pattern>download a screen sharing application</pattern>
+        <pattern>share your phone screen with us</pattern>
+        <pattern>give control of your device</pattern>
+        <pattern>enable remote access</pattern>
+        <pattern>install this app for refund</pattern>
+        <pattern>install apk for kyc verification</pattern>
+        <pattern>allow accessibility access</pattern>
+        <pattern>keep the screen sharing session active</pattern>
+        <pattern>open the remote support application</pattern>
+        <pattern>install this remote access application</pattern>
+        <pattern>download this screen sharing app</pattern>
+        <pattern>share your screen with our support agent</pattern>
+        <pattern>install this apk to receive a refund</pattern>
+        <pattern>enable accessibility permission for our agent</pattern>
+        <pattern>install this support application from the link</pattern>
+        <pattern>give remote access to fix your account</pattern>
+        <pattern>download an app to complete kyc</pattern>
+        <pattern>download the digital invitation card</pattern>
+        <pattern>install this apk</pattern>
+        <pattern>invitation apk</pattern>
+        <pattern>card invitation apk</pattern>
+    </category>
+    <category id="upi_scam" name="UPI and QR Payment Scam" weight="28">
+        <pattern>enter your upi pin to receive money</pattern>
+        <pattern>scan this qr code to receive money</pattern>
+        <pattern>scan qr to claim cashback</pattern>
+        <pattern>approve this collect request</pattern>
+        <pattern>accept payment request to receive money</pattern>
+        <pattern>enter your mpin to receive payment</pattern>
+        <pattern>approve this upi request</pattern>
+        <pattern>send money to verify your upi</pattern>
+        <pattern>pay a small amount to receive cashback</pattern>
+        <pattern>receive money by entering your pin</pattern>
+        <pattern>you must enter your upi pin to receive</pattern>
+        <pattern>scan this qr code to get money</pattern>
+        <pattern>enter upi pin to receive payment</pattern>
+        <pattern>approve the collect request to receive money</pattern>
+        <pattern>enter upi pin to receive money</pattern>
+        <pattern>enter your upi pin for refund</pattern>
+        <pattern>scan qr code to receive payment</pattern>
+        <pattern>approve the collect request</pattern>
+        <pattern>accept this payment request</pattern>
+        <pattern>you will receive money after entering pin</pattern>
+        <pattern>enter mpin to get cashback</pattern>
+        <pattern>send a collect request</pattern>
+        <pattern>approve upi collect request</pattern>
+        <pattern>scan this qr to claim refund</pattern>
+        <pattern>pay through upi to verify account</pattern>
+        <pattern>share your upi pin</pattern>
+        <pattern>you must enter upi pin to accept payment</pattern>
+        <pattern>accept the payment request to get refund</pattern>
+        <pattern>scan this qr code to receive payment</pattern>
+        <pattern>share your upi pin for refund</pattern>
+        <pattern>your upi account will be blocked</pattern>
+        <pattern>send money to verify your upi account</pattern>
+        <pattern>receive money by entering your mpin</pattern>
+        <pattern>approve the collect request sent to you</pattern>
+        <pattern>click here to accept the amount</pattern>
+        <pattern>click to accept the amount</pattern>
+        <pattern>accept the amount into your bank</pattern>
+        <pattern>received in your account via upi</pattern>
+    </category>
+    <category id="digital_arrest" name="Digital Arrest and Police Impersonation" weight="30">
+        <pattern>you are under digital arrest</pattern>
+        <pattern>digital arrest warrant</pattern>
+        <pattern>your aadhaar is linked to a crime</pattern>
+        <pattern>aadhaar card has been linked to a money laundering case</pattern>
+        <pattern>your aadhaar has been linked to a crime</pattern>
+        <pattern>your bank account is involved in illegal activity</pattern>
+        <pattern>money laundering case</pattern>
+        <pattern>police complaint has been registered against your name</pattern>
+        <pattern>a warrant has been issued in your name</pattern>
+        <pattern>arrest warrant has been issued</pattern>
+        <pattern>you will be arrested</pattern>
+        <pattern>avoid arrest</pattern>
+        <pattern>prevent your arrest</pattern>
+        <pattern>cyber crime department</pattern>
+        <pattern>cyber crime officer</pattern>
+        <pattern>officer from the cyber crime department</pattern>
+        <pattern>investigation officer</pattern>
+        <pattern>police verification is required</pattern>
+        <pattern>video call for verification</pattern>
+        <pattern>remain on a video call</pattern>
+        <pattern>stay on the video call</pattern>
+        <pattern>do not disconnect the call</pattern>
+        <pattern>security deposit to prevent your arrest</pattern>
+        <pattern>transfer the security deposit</pattern>
+        <pattern>your aadhaar number is being used illegally</pattern>
+        <pattern>your identity is linked to a criminal case</pattern>
+        <pattern>you are involved in a cyber crime case</pattern>
+        <pattern>your bank account is under investigation</pattern>
+        <pattern>your aadhaar is used in illegal activity</pattern>
+        <pattern>you must join a video call with police</pattern>
+        <pattern>do not leave the video call</pattern>
+        <pattern>pay the verification deposit</pattern>
+        <pattern>transfer money for police verification</pattern>
+        <pattern>your case will be closed after payment</pattern>
+        <pattern>a digital arrest notice has been issued</pattern>
+        <pattern>you are under investigation by police</pattern>
+        <pattern>a police case has been registered against you</pattern>
+        <pattern>you are being investigated by cyber police</pattern>
+        <pattern>transfer money for verification by police</pattern>
+        <pattern>keep this call confidential</pattern>
+        <pattern>do not disconnect this video call</pattern>
+        <pattern>pay a security deposit to avoid arrest</pattern>
+        <pattern>we will send police to your home unless you pay</pattern>
+    </category>
+    <category id="impersonation" name="Authority Impersonation" weight="15">
+        <pattern>electricity officer</pattern>
+        <pattern>bank verification officer</pattern>
+        <pattern>bank official</pattern>
+        <pattern>customer care officer</pattern>
+        <pattern>government verification officer</pattern>
+        <pattern>income tax officer</pattern>
+        <pattern>police officer</pattern>
+        <pattern>telecom department officer</pattern>
+        <pattern>rbi verification officer</pattern>
+        <pattern>customs officer</pattern>
+        <pattern>cyber crime department</pattern>
+        <pattern>investigation officer</pattern>
+        <pattern>calling from your bank</pattern>
+        <pattern>we are calling from the bank</pattern>
+        <pattern>bank customer care department</pattern>
+        <pattern>your bank support team</pattern>
+        <pattern>rbi officer calling</pattern>
+        <pattern>income tax department calling</pattern>
+        <pattern>we are from the telecom department</pattern>
+        <pattern>calling on behalf of the police</pattern>
+        <pattern>official from the courier department</pattern>
+        <pattern>representative of your bank</pattern>
+        <pattern>bank employee verification team</pattern>
+        <pattern>this is the bank kyc department</pattern>
+        <pattern>we are from the income tax department</pattern>
+        <pattern>i am calling from the police department</pattern>
+        <pattern>this message is from rbi</pattern>
+        <pattern>we are from your electricity board</pattern>
+        <pattern>your bank manager asked us to contact you</pattern>
+        <pattern>official customer care support team</pattern>
+        <pattern>government grant department contacting you</pattern>
+        <pattern>your parcel is held by customs department</pattern>
+        <pattern>call our officer</pattern>
+        <pattern>immediately call our officer</pattern>
+    </category>
+    <category id="urgency" name="Urgency and Pressure" weight="5">
+        <pattern>immediately</pattern>
+        <pattern>urgent action required</pattern>
+        <pattern>act immediately</pattern>
+        <pattern>act now</pattern>
+        <pattern>within 24 hours</pattern>
+        <pattern>within one hour</pattern>
+        <pattern>last warning</pattern>
+        <pattern>final warning</pattern>
+        <pattern>expires today</pattern>
+        <pattern>limited time offer</pattern>
+        <pattern>respond without delay</pattern>
+        <pattern>do it right now</pattern>
+        <pattern>today is the last date</pattern>
+        <pattern>by today</pattern>
+        <pattern>before midnight</pattern>
+        <pattern>within the next few minutes</pattern>
+        <pattern>immediate action is required</pattern>
+        <pattern>do this right away</pattern>
+        <pattern>last chance to complete</pattern>
+        <pattern>your service ends today</pattern>
+        <pattern>complete this today</pattern>
+        <pattern>act within 10 minutes</pattern>
+        <pattern>failure to act immediately</pattern>
+        <pattern>urgent response required</pattern>
+        <pattern>complete immediately</pattern>
+        <pattern>verify immediately</pattern>
+        <pattern>do it today</pattern>
+        <pattern>before your account is blocked</pattern>
+        <pattern>without delay</pattern>
+        <pattern>urgent kyc update</pattern>
+        <pattern>urgent account verification</pattern>
+        <pattern>act today</pattern>
+        <pattern>by the end of today</pattern>
+        <pattern>within a few hours</pattern>
+        <pattern>right away</pattern>
+        <pattern>complete your kyc immediately</pattern>
+        <pattern>verify your account immediately</pattern>
+        <pattern>act immediately to avoid suspension</pattern>
+        <pattern>respond within twenty four hours</pattern>
+        <pattern>respond within 24 hours</pattern>
+        <pattern>complete verification today</pattern>
+        <pattern>act before midnight</pattern>
+        <pattern>offer expires today</pattern>
+        <pattern>limited time offer ends today</pattern>
+        <pattern>last chance to claim</pattern>
+        <pattern>final warning before account closure</pattern>
+        <pattern>within the next few hours</pattern>
+        <pattern>tonight at</pattern>
+        <pattern>urgent</pattern>
+    </category>
+    <category id="secrecy" name="Secrecy and Isolation Pressure" weight="8">
+        <pattern>do not tell anyone</pattern>
+        <pattern>do not inform your family</pattern>
+        <pattern>keep this confidential</pattern>
+        <pattern>keep this transaction secret</pattern>
+        <pattern>do not contact your bank</pattern>
+        <pattern>do not disconnect the call</pattern>
+        <pattern>do not discuss this matter with anyone</pattern>
+        <pattern>do not discuss this with anyone</pattern>
+        <pattern>do not tell your family</pattern>
+        <pattern>keep this transaction confidential</pattern>
+        <pattern>keep this matter secret</pattern>
+        <pattern>stay on the call and tell nobody</pattern>
+        <pattern>this is confidential information</pattern>
+        <pattern>do not share this conversation</pattern>
+        <pattern>do not tell anyone about this call</pattern>
+        <pattern>do not discuss this with your family</pattern>
+        <pattern>do not inform the police</pattern>
+        <pattern>this is a confidential investigation</pattern>
+        <pattern>stay on the call and do not disconnect</pattern>
+    </category>
+    <category id="sim_fraud" name="SIM and Mobile Account Fraud" weight="20">
+        <pattern>your sim will be blocked</pattern>
+        <pattern>sim card will be deactivated</pattern>
+        <pattern>mobile number will be disconnected</pattern>
+        <pattern>your sim will be suspended</pattern>
+        <pattern>complete tele verification</pattern>
+        <pattern>share otp to reactivate sim</pattern>
+        <pattern>update sim kyc immediately</pattern>
+        <pattern>your mobile number will be blocked</pattern>
+        <pattern>your sim card will be blocked today</pattern>
+        <pattern>complete sim kyc to avoid disconnection</pattern>
+        <pattern>your sim card will be blocked</pattern>
+        <pattern>your mobile number will be deactivated</pattern>
+        <pattern>sim verification is pending</pattern>
+        <pattern>update your sim kyc</pattern>
+        <pattern>complete sim card verification</pattern>
+        <pattern>your sim will stop working</pattern>
+        <pattern>your mobile connection will be suspended</pattern>
+        <pattern>sim card will be disconnected</pattern>
+        <pattern>verify your mobile number to continue</pattern>
+        <pattern>your number is marked for deactivation</pattern>
+        <pattern>your sim card will be deactivated</pattern>
+        <pattern>sim kyc expires today</pattern>
+        <pattern>update sim kyc through this link</pattern>
+        <pattern>your sim will stop working unless verified</pattern>
+        <pattern>share otp to prevent sim deactivation</pattern>
+        <pattern>your number is being ported without permission</pattern>
+    </category>
+    <category id="link_instruction" name="Suspicious Link Instructions" weight="12">
+        <pattern>click the link to verify</pattern>
+        <pattern>click the link below</pattern>
+        <pattern>click here to update kyc</pattern>
+        <pattern>tap this link to claim</pattern>
+        <pattern>open the link to receive payment</pattern>
+        <pattern>verify your account using this link</pattern>
+        <pattern>update your details through this link</pattern>
+        <pattern>login through this link</pattern>
+        <pattern>enter your details on this website</pattern>
+        <pattern>click below to avoid suspension</pattern>
+        <pattern>click here to restore your account</pattern>
+        <pattern>click the link to complete kyc</pattern>
+        <pattern>click here to prevent account blocking</pattern>
+        <pattern>open this link to update your bank details</pattern>
+        <pattern>open the link to continue</pattern>
+        <pattern>visit this link immediately</pattern>
+        <pattern>use the link below to update</pattern>
+        <pattern>click here to claim</pattern>
+        <pattern>open this website for refund</pattern>
+        <pattern>follow this link for kyc</pattern>
+        <pattern>verify your account through this link</pattern>
+        <pattern>download the file from this link</pattern>
+        <pattern>submit your details on this website</pattern>
+        <pattern>click this link</pattern>
+        <pattern>click this link to verify your details</pattern>
+        <pattern>click this link to verify</pattern>
+        <pattern>click this link to complete verification</pattern>
+        <pattern>click this link to update your kyc</pattern>
+        <pattern>click this link to avoid account suspension</pattern>
+        <pattern>click this link to unblock your account</pattern>
+        <pattern>tap this link to verify your account</pattern>
+        <pattern>open this link to complete kyc</pattern>
+        <pattern>visit this link to verify details</pattern>
+        <pattern>use this link to update your account</pattern>
+        <pattern>follow this link to verify your identity</pattern>
+        <pattern>click the link to confirm your details</pattern>
+        <pattern>click here to verify your bank account</pattern>
+        <pattern>click this link immediately</pattern>
+        <pattern>click this link to complete your kyc</pattern>
+        <pattern>tap the link below to verify your bank account</pattern>
+        <pattern>open the link and enter your details</pattern>
+        <pattern>visit this website to update your kyc</pattern>
+        <pattern>use the link to reactivate your account</pattern>
+        <pattern>follow this link to claim your refund</pattern>
+        <pattern>click here to receive your payment</pattern>
+        <pattern>scan the qr code to receive money</pattern>
+        <pattern>download the app from this link</pattern>
+        <pattern>install the apk sent in this message</pattern>
+        <pattern>open this shortened link</pattern>
+        <pattern>verify your account at the link below</pattern>
+        <pattern>download the app below</pattern>
+        <pattern>install app from link</pattern>
+        <pattern>click link to chat on whatsapp</pattern>
+        <pattern>message us on whatsapp</pattern>
+        <pattern>contact on telegram</pattern>
+        <pattern>click here to verify immediately</pattern>
+        <pattern>click here to accept</pattern>
+    </category>
+    <category id="loan_repayment_context" name="Loan Repayment Notice" weight="5">
+        <pattern>personal loan</pattern>
+        <pattern>loan repayment</pattern>
+        <pattern>loan installment</pattern>
+        <pattern>loan instalment</pattern>
+        <pattern>emi repayment</pattern>
+        <pattern>loan account</pattern>
+        <pattern>loan charges</pattern>
+        <pattern>loan overdue charges</pattern>
+        <pattern>personal loan account</pattern>
+        <pattern>repayment of your loan</pattern>
+        <pattern>loan payment reminder</pattern>
+        <pattern>your loan installment is due</pattern>
+        <pattern>your loan instalment is due</pattern>
+        <pattern>personal loan repayment</pattern>
+        <pattern>overdue loan payment</pattern>
+        <pattern>loan installment is due</pattern>
+        <pattern>loan emi is due</pattern>
+        <pattern>your loan account has an overdue amount</pattern>
+        <pattern>loan processing fee required before disbursement</pattern>
+        <pattern>pay advance fee to release loan</pattern>
+        <pattern>instant loan approval guaranteed</pattern>
+        <pattern>loan approved without credit check</pattern>
+        <pattern>pay insurance fee to receive loan</pattern>
+        <pattern>loan amount will be released after payment</pattern>
+        <pattern>clear overdue loan charges immediately</pattern>
+    </category>
+    <category id="scheduled_bank_debit" name="Scheduled Bank Debit Notice" weight="5">
+        <pattern>will be debited</pattern>
+        <pattern>will be deducted</pattern>
+        <pattern>amount will be debited</pattern>
+        <pattern>charges will be debited</pattern>
+        <pattern>emi will be debited</pattern>
+        <pattern>installment will be debited</pattern>
+        <pattern>instalment will be debited</pattern>
+        <pattern>debit will be made</pattern>
+        <pattern>auto debit is scheduled</pattern>
+        <pattern>automatic debit is scheduled</pattern>
+        <pattern>scheduled for debit</pattern>
+        <pattern>debit from your bank account</pattern>
+        <pattern>will be debited today</pattern>
+        <pattern>will be deducted from your account</pattern>
+        <pattern>scheduled debit from your account</pattern>
+        <pattern>loan charges will be debited</pattern>
+        <pattern>debit will happen tomorrow</pattern>
+    </category>
+    <category id="advance_account_funding" name="Advance Account Funding Instruction" weight="8">
+        <pattern>fund your linked bank account</pattern>
+        <pattern>fund your bank account in advance</pattern>
+        <pattern>maintain sufficient balance</pattern>
+        <pattern>keep sufficient balance in your account</pattern>
+        <pattern>ensure sufficient balance</pattern>
+        <pattern>keep funds in your account</pattern>
+        <pattern>maintain balance in your linked account</pattern>
+        <pattern>add funds to your bank account</pattern>
+        <pattern>ensure funds are available</pattern>
+        <pattern>keep your account funded</pattern>
+        <pattern>fund your linked account in advance</pattern>
+        <pattern>maintain adequate balance in your account</pattern>
+        <pattern>maintain sufficient balance in your account</pattern>
+        <pattern>keep sufficient funds in your bank account</pattern>
+        <pattern>ensure sufficient balance before debit</pattern>
+        <pattern>add funds to your linked account</pattern>
+        <pattern>keep money available for the debit</pattern>
+        <pattern>fund your account in advance</pattern>
+        <pattern>add money to your account to receive funds</pattern>
+        <pattern>deposit money to activate your wallet</pattern>
+        <pattern>maintain balance to release your loan</pattern>
+        <pattern>fund your account before receiving the transfer</pattern>
+    </category>
+    <category id="kyc_phishing" name="KYC Phishing and Verification Link" weight="22">
+        <pattern>complete your kyc through this link</pattern>
+        <pattern>update kyc immediately using this link</pattern>
+        <pattern>kyc verification link</pattern>
+        <pattern>kyc update link</pattern>
+        <pattern>verify kyc to avoid account suspension</pattern>
+        <pattern>submit kyc documents through this website</pattern>
+        <pattern>your kyc is incomplete click here</pattern>
+        <pattern>kyc will expire today verify now</pattern>
+        <pattern>reverify your bank account through this link</pattern>
+        <pattern>update your bank kyc online immediately</pattern>
+        <pattern>complete re kyc to keep account active</pattern>
+        <pattern>kyc pending account will be blocked</pattern>
+        <pattern>provide details to reactivate kyc</pattern>
+        <pattern>verify your account using the link below</pattern>
+        <pattern>complete your kyc</pattern>
+        <pattern>complete kyc immediately</pattern>
+        <pattern>complete your kyc immediately to avoid account suspension</pattern>
+        <pattern>kyc verification through this link</pattern>
+        <pattern>verify your kyc using this link</pattern>
+        <pattern>bank kyc update through link</pattern>
+        <pattern>update kyc to prevent account closure</pattern>
+        <pattern>incomplete pan kyc update</pattern>
+        <pattern>pan kyc update</pattern>
+        <pattern>kyc update</pattern>
+    </category>
+    <category id="guaranteed_return_claim" name="Guaranteed Investment Return Claim" weight="22">
+        <pattern>guaranteed returns</pattern>
+        <pattern>guaranteed profit</pattern>
+        <pattern>assured returns</pattern>
+        <pattern>fixed returns every day</pattern>
+        <pattern>fixed daily profit</pattern>
+        <pattern>guaranteed monthly income</pattern>
+        <pattern>assured profit on investment</pattern>
+        <pattern>no loss investment returns</pattern>
+        <pattern>returns are guaranteed</pattern>
+        <pattern>earn guaranteed interest</pattern>
+        <pattern>profit is guaranteed</pattern>
+        <pattern>guaranteed return on your deposit</pattern>
+        <pattern>guaranteed daily profit</pattern>
+        <pattern>guaranteed profit every day</pattern>
+        <pattern>guaranteed returns every week</pattern>
+        <pattern>guaranteed return in seven days</pattern>
+        <pattern>assured daily income</pattern>
+        <pattern>fixed profit with guaranteed returns</pattern>
+    </category>
+    <category id="rapid_profit_claim" name="Unrealistic Rapid Profit Claim" weight="25">
+        <pattern>double your money within seven days</pattern>
+        <pattern>double your money in seven days</pattern>
+        <pattern>double your investment in one week</pattern>
+        <pattern>triple your money quickly</pattern>
+        <pattern>get 100 percent profit in a week</pattern>
+        <pattern>earn 50 percent profit daily</pattern>
+        <pattern>multiply your money in days</pattern>
+        <pattern>instant high profit</pattern>
+        <pattern>make huge profits overnight</pattern>
+        <pattern>earn money within minutes</pattern>
+        <pattern>turn a small investment into huge profits</pattern>
+        <pattern>double your deposit in a few days</pattern>
+        <pattern>double your money in 7 days</pattern>
+        <pattern>double money in one week</pattern>
+        <pattern>double your investment in seven days</pattern>
+        <pattern>100 percent return in seven days</pattern>
+        <pattern>earn double in a week</pattern>
+    </category>
+    <category id="zero_risk_claim" name="Zero Risk Investment Claim" weight="15">
+        <pattern>zero risk investment</pattern>
+        <pattern>no risk at all</pattern>
+        <pattern>risk free returns</pattern>
+        <pattern>no chance of loss</pattern>
+        <pattern>guaranteed profit with zero risk</pattern>
+        <pattern>investment without any risk</pattern>
+        <pattern>completely risk free</pattern>
+        <pattern>capital is fully safe with high returns</pattern>
+        <pattern>zero risk</pattern>
+        <pattern>zero risk returns</pattern>
+        <pattern>no risk guaranteed profit</pattern>
+        <pattern>without any risk</pattern>
+        <pattern>risk free profit</pattern>
+    </category>
+    <category id="advance_fee_scam" name="Advance Fee or Release Fee Demand" weight="20">
+        <pattern>pay a processing fee to release funds</pattern>
+        <pattern>pay a fee before receiving the money</pattern>
+        <pattern>send money to unlock your account balance</pattern>
+        <pattern>pay a clearance fee to release payment</pattern>
+        <pattern>deposit a refundable security fee</pattern>
+        <pattern>pay tax before receiving your prize</pattern>
+        <pattern>transfer a fee to release your parcel</pattern>
+        <pattern>pay an activation fee before withdrawal</pattern>
+        <pattern>pay a withdrawal fee to access earnings</pattern>
+    </category>
+    <category id="fake_refund" name="Fake Refund or Customer Support" weight="20">
+        <pattern>you are eligible for a refund click here</pattern>
+        <pattern>claim your refund by entering card details</pattern>
+        <pattern>refund pending verify your bank account</pattern>
+        <pattern>customer support needs your otp</pattern>
+        <pattern>call this number for refund assistance</pattern>
+        <pattern>install this app to process your refund</pattern>
+        <pattern>share screen to receive refund</pattern>
+        <pattern>refund will be credited after you pay a fee</pattern>
+    </category>
+    <category id="ecommerce_scam" name="Fake Shopping or Marketplace Deal" weight="18">
+        <pattern>pay outside the shopping platform</pattern>
+        <pattern>seller asks you to pay directly</pattern>
+        <pattern>your order is cancelled click to refund</pattern>
+        <pattern>pay extra to confirm your online order</pattern>
+        <pattern>limited stock pay now through this link</pattern>
+        <pattern>send advance payment to reserve the product</pattern>
+        <pattern>receive payment by scanning this qr code</pattern>
+    </category>
+    <category id="charity_scam" name="Suspicious Donation or Charity Request" weight="15">
+        <pattern>donate immediately through this personal account</pattern>
+        <pattern>send donation to this upi id urgently</pattern>
+        <pattern>pay a fee to receive donation funds</pattern>
+        <pattern>emergency donation transfer now</pattern>
+        <pattern>donate using this unverified payment link</pattern>
+    </category>
+    <category id="account_mule" name="Money Mule or Suspicious Account Use" weight="25">
+        <pattern>use your bank account to receive money for us</pattern>
+        <pattern>receive money and transfer it to another account</pattern>
+        <pattern>let us use your account for commission</pattern>
+        <pattern>share your account to process payments</pattern>
+        <pattern>open a bank account and get paid</pattern>
+        <pattern>receive funds on behalf of a third party</pattern>
+        <pattern>keep a commission and forward the balance</pattern>
+    </category>
+    <category id="subsidy_scam" name="Fake Subsidy or Government Scheme" weight="20">
+        <pattern>gas subsidy pending</pattern>
+        <pattern>lpg subsidy will stop</pattern>
+        <pattern>electricity subsidy refund</pattern>
+        <pattern>pm kisan installment</pattern>
+        <pattern>government grant approved</pattern>
+        <pattern>tax refund approved click here</pattern>
+        <pattern>claim your government relief</pattern>
+        <pattern>update kyc for subsidy</pattern>
+    </category>
+    <category id="extortion_threat" name="Blackmail or Sextortion Threat" weight="30">
+        <pattern>we have recorded your video</pattern>
+        <pattern>your video call is recorded</pattern>
+        <pattern>send money or i will leak</pattern>
+        <pattern>pay or i will share your video</pattern>
+        <pattern>i will send this to your contacts</pattern>
+        <pattern>leak your photos and videos</pattern>
+        <pattern>settle this before it goes viral</pattern>
+    </category>
+    <category id="callback_trap" name="Suspicious Callback or Support Number" weight="18">
+        <pattern>call our helpline immediately</pattern>
+        <pattern>call this number immediately</pattern>
+        <pattern>contact customer care at</pattern>
+        <pattern>call officer immediately</pattern>
+        <pattern>dial this number to resolve</pattern>
+        <pattern>call our officer at</pattern>
+        <pattern>call our officer</pattern>
+    </category>
+</scamRules>
